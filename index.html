@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Milatte — pure Alpine dairy. Fresh organic milk the way nature intended."
+    />
+    <title>Milatte — Milk the Way Nature Intended</title>
+    <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/main.css">
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__inner">
+        <a class="logo" href="#home" aria-label="Milatte home">
+          <img
+            class="logo__icon"
+            src="assets/icons/dairy-logo.png"
+            alt=""
+            width="40"
+            height="40"
+          />
+          <span class="logo__text">Milatte</span>
+        </a>
+
+        <nav class="nav" id="nav" aria-label="Main navigation">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a class="nav__link" href="#home" aria-current="page">Home</a>
+            </li>
+            <li class="nav__item">
+              <a class="nav__link" href="about.html">About us</a>
+            </li>
+            <li class="nav__item">
+              <a class="nav__link" href="articles.html">Articles</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header__actions">
+          <a class="header__cart" href="#newsletter" aria-label="Shopping bag">
+            <img src="assets/icons/cart.svg" alt="" width="40" height="40" />
+          </a>
+          <button
+            class="burger"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="nav"
+          >
+            <span class="burger__line"></span>
+            <span class="burger__line"></span>
+            <span class="burger__line"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page">
+      <section class="hero" id="home">
+        <div class="hero__inner">
+          <p class="hero__accent" data-fit="index-1">Alpines</p>
+          <div class="hero__intro">
+            <h1 class="hero__title" data-fit="index-2"><span class="ln" style="--lx:1.19px;--ws:-1.062px">MILK THE WAY</span><br /> <span class="ln" style="--lx:1.00px;--ws:-1.000px">NATURE INTENDED</span></h1>
+          </div>
+          <div class="hero__media">
+            <img
+              class="hero__image"
+              src="assets/images/hero-pour.jpg"
+              alt="Pouring fresh Alpine milk"
+              width="736"
+              height="552"
+            />
+          </div>
+          <p class="hero__text" data-fit="index-3"><span class="ln" style="--lx:-0.18px;--ws:-0.043px">Pure nature in every drop, straight</span> <span class="ln" style="--lx:0.99px;--ws:0.275px">to your table. Fresh</span> <span class="ln" style="--lx:0.01px;--ws:-0.500px">Alpine milk</span> <span class="ln" style="--lx:1.14px;--ws:-0.375px">the way</span><br /> <span class="ln" style="--lx:0.44px;--ws:0.250px">nature intended is at</span> <span class="ln" style="--lx:2.00px;--ws:-0.625px">the heart</span> <span class="ln" style="--lx:3.27px;--ws:-0.037px">of everything we do.</span> <span class="ln" style="--lx:2.46px;--ws:-0.338px">We bring you naturally</span><br /> <span class="ln" style="--lx:-0.29px;--ws:-0.250px">delicious dairy crafted</span> <span class="ln" style="--lx:1.08px;--ws:0.286px">with family traditions and ultimate care.</span> <span class="ln" style="--lx:0.32px;--ws:0.500px">It goes</span><br /> <span class="ln" style="--lx:0.25px;--ws:-0.300px">directly from our happy cows</span> <span class="ln" style="--lx:0.45px;--ws:-0.000px">to your healthy family.</span> <span class="ln" style="--lx:-0.61px;--ws:0.437px">Enjoy 100<span class="g-pct">%</span> organic</span><br /> <span class="ln" style="--lx:-0.10px;--ws:0.063px">dairy products you</span> <span class="ln" style="--lx:-0.80px;--ws:0.262px">can trust every day.</span></p>
+        </div>
+      </section>
+
+      <section class="banner" aria-label="Alpine cows">
+        <img
+          class="banner__image"
+          src="assets/images/home-banner.png"
+          alt="Two cows in a green Alpine pasture"
+          width="1440"
+          height="657"
+        />
+      </section>
+
+      <section class="features" id="about">
+        <div class="features__inner">
+          <article class="feature">
+            <div class="feature__icon">
+              <img
+                class="feature__ellipse"
+                src="assets/icons/ellipse.svg"
+                alt=""
+                width="200"
+                height="200"
+              />
+              <img
+                class="feature__pic feature__pic--organic"
+                src="assets/icons/organic.png"
+                alt=""
+                width="120"
+                height="120"
+              />
+            </div>
+            <h2 class="feature__title" data-fit="index-4"><span class="ln" style="--lx:2.06px;--ws:-2.375px"><span class="feature__num">100%</span> Organic</span></h2>
+            <p class="feature__text" data-fit="index-5"><span class="ln" style="--lx:0.13px;--ws:2.375px">No artificial</span> <span class="ln" style="--lx:0.50px;--ws:0.625px">additives or</span><br /> <span class="ln" style="--lx:0.46px;--ws:0.500px">preservatives, just pure</span><br /> <span class="ln" style="--lx:0.62px;--ws:0.000px">nature</span></p>
+          </article>
+
+          <article class="feature">
+            <div class="feature__icon">
+              <img
+                class="feature__ellipse"
+                src="assets/icons/ellipse.svg"
+                alt=""
+                width="200"
+                height="200"
+              />
+              <img
+                class="feature__pic feature__pic--premium"
+                src="assets/icons/premium.png"
+                alt=""
+                width="120"
+                height="120"
+              />
+            </div>
+            <h2 class="feature__title" data-fit="index-6"><span class="ln" style="--lx:-0.25px;--ws:-0.500px">Premium Quality</span></h2>
+            <p class="feature__text" data-fit="index-7"><span class="ln" style="--lx:0.79px;--ws:1.125px">Crafted using time-</span><br /> <span class="ln" style="--lx:-0.25px;--ws:-0.000px">honored recipes for</span> <span class="ln" style="--lx:1.00px;--ws:0.000px">the</span><br /> <span class="ln" style="--lx:-0.06px;--ws:2.125px">finest taste</span></p>
+          </article>
+
+          <article class="feature">
+            <div class="feature__icon">
+              <img
+                class="feature__ellipse"
+                src="assets/icons/ellipse.svg"
+                alt=""
+                width="200"
+                height="200"
+              />
+              <img
+                class="feature__pic feature__pic--family"
+                src="assets/icons/family.png"
+                alt=""
+                width="120"
+                height="120"
+              />
+            </div>
+            <h2 class="feature__title" data-fit="index-8"><span class="ln" style="--lx:0.50px;--ws:-1.000px">Family Farming</span></h2>
+            <p class="feature__text" data-fit="index-9"><span class="ln" style="--lx:-0.42px;--ws:-0.063px">Sourced from happy</span><br /> <span class="ln" style="--lx:-0.34px;--ws:-0.162px">grass-fed cows on local</span><br /> <span class="ln" style="--lx:-0.50px;--ws:0.000px">pastures</span></p>
+          </article>
+        </div>
+      </section>
+
+      <section class="traditions">
+        <div class="traditions__inner">
+          <div class="traditions__media">
+            <img
+              class="traditions__image"
+              src="assets/images/home-traditions.png"
+              alt="Assorted dairy products on a rustic wooden table"
+              width="640"
+              height="463"
+            />
+          </div>
+          <div class="traditions__content">
+            <h2 class="traditions__title" data-fit="index-10"><span class="ln" style="--lx:-0.00px;--ws:-0.625px">Dairy Production</span> <span class="ln" style="--lx:0.75px;--ws:0.000px">Traditions,</span><br /> <span class="ln" style="--lx:-0.29px;--ws:-0.375px">Proven by Time</span></h2>
+            <p class="traditions__text" data-fit="index-11"><span class="ln" style="--lx:0.10px;--ws:-0.238px">For generations, we have preserved</span> <span class="ln" style="--lx:0.74px;--ws:0.875px">the authentic methods</span> <span class="ln" style="--lx:0.70px;--ws:0.000px">of</span><br class="fl" /> <span class="ln" style="--lx:0.27px;--ws:-0.200px">dairy craftsmanship. Combining heritage with</span> <span class="ln" style="--lx:1.17px;--ws:-0.875px">modern safety</span><br class="fl" /> <span class="ln" style="--lx:0.46px;--ws:0.025px">standards, we deliver the same rich,</span> <span class="ln" style="--lx:0.13px;--ws:0.625px">natural taste</span> <span class="ln" style="--lx:2.12px;--ws:0.000px">that families</span><br class="fl" /> <span class="ln" style="--lx:-0.11px;--ws:-0.175px">have loved for decades.</span></p>
+            <a class="button button--primary" href="about.html">
+              Discover our Story
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="articles" id="articles">
+        <div class="articles__header">
+          <h2 class="articles__title" data-fit="index-12"><span class="ln" style="--lx:-0.15px;--ws:0.612px">Handpicked Stories From the Farm</span></h2>
+          <p class="articles__subtitle" data-fit="index-13"><span class="ln" style="--lx:-0.02px;--ws:0.008px">Discover the secrets behind organic dairy, traditional craftsmanship, and healthy living.</span></p>
+        </div>
+
+        <div class="articles__grid">
+          <article class="article-card">
+            <div class="article-card__media">
+              <img
+                class="article-card__image"
+                src="assets/images/home-card-milk.png"
+                alt="Bottle of fresh milk among flowers"
+                width="420"
+                height="217"
+              />
+            </div>
+            <div class="article-card__body">
+              <h3 class="article-card__title" data-fit="index-14"><span class="ln" style="--lx:0.67px;--ws:0.125px">What Does <span class="g-q">“</span>Organic<span class="g-q">”</span></span> <span class="ln" style="--lx:-0.62px;--ws:0.000px">Truly</span><br /> <span class="ln" style="--lx:0.59px;--ws:-0.538px">Mean for Your Health?</span></h3>
+              <p class="article-card__text" data-fit="index-15"><span class="ln" style="--lx:0.19px;--ws:0.188px">Not all milk</span> <span class="ln" style="--lx:-0.50px;--ws:-0.500px">is created</span> <span class="ln" style="--lx:0.42px;--ws:-0.500px">equal. Dive deep</span><br /> <span class="ln" style="--lx:0.00px;--ws:1.250px">into the</span> <span class="ln" style="--lx:-0.10px;--ws:-0.688px">science of grass-fed</span> <span class="ln" style="--lx:0.62px;--ws:-0.500px">dairy and</span><br /> <span class="ln" style="--lx:-0.13px;--ws:-0.625px">discover how</span> <span class="ln" style="--lx:1.02px;--ws:-0.688px">traditional farming preserves</span><br /> <span class="ln" style="--lx:-0.05px;--ws:0.575px">essential vitamins that forks</span> <span class="ln" style="--lx:-0.85px;--ws:0.000px">lose.</span></p>
+              <a class="button button--sm" href="article-organic.html">Read Article</a>
+            </div>
+          </article>
+
+          <article class="article-card">
+            <div class="article-card__media">
+              <img
+                class="article-card__image"
+                src="assets/images/home-card-cows.png"
+                alt="Cows grazing in a misty alpine field"
+                width="420"
+                height="217"
+              />
+            </div>
+            <div class="article-card__body">
+              <h3 class="article-card__title" data-fit="index-16"><span class="ln" style="--lx:0.70px;--ws:0.013px">365 Days on Pasture:</span> <span class="ln" style="--lx:-0.41px;--ws:0.000px">Why</span><br /> <span class="ln" style="--lx:0.25px;--ws:-1.000px">Cows Make</span> <span class="ln" style="--lx:0.88px;--ws:0.875px">Better Milk?</span></h3>
+              <p class="article-card__text" data-fit="index-17"><span class="ln" style="--lx:0.85px;--ws:-0.438px">Follow our herd</span> <span class="ln" style="--lx:1.96px;--ws:0.125px">through the seasons.</span><br /> <span class="ln" style="--lx:0.71px;--ws:-0.375px">Explore how free-range grazing and alpine</span><br /> <span class="ln" style="--lx:0.65px;--ws:-0.162px">clean air directly impact</span> <span class="ln" style="--lx:2.13px;--ws:-0.687px">the rich, creamy</span><br /> <span class="ln" style="--lx:1.95px;--ws:0.011px">texture and natural sweetness of Milatte</span><br /> <span class="ln" style="--lx:1.00px;--ws:0.000px">dairy.</span></p>
+              <a class="button button--sm" href="article-pasture.html">Read Article</a>
+            </div>
+          </article>
+
+          <article class="article-card">
+            <div class="article-card__media">
+              <img
+                class="article-card__image"
+                src="assets/images/home-card-cheese.png"
+                alt="Cheese board with honey and grapes"
+                width="420"
+                height="217"
+              />
+            </div>
+            <div class="article-card__body">
+              <h3 class="article-card__title" data-fit="index-18"><span class="ln" style="--lx:-0.21px;--ws:0.250px">The Art of</span> <span class="ln" style="--lx:1.25px;--ws:-0.250px">the Perfect</span><br /> <span class="ln" style="--lx:-0.02px;--ws:-0.438px">Cheeseboard: Cheese Guide</span></h3>
+              <p class="article-card__text" data-fit="index-19"><span class="ln" style="--lx:-0.54px;--ws:-0.225px">Impress your guests with</span> <span class="ln" style="--lx:1.55px;--ws:-0.250px">the ultimate</span><br /> <span class="ln" style="--lx:0.18px;--ws:-0.450px">dairy selection. Learn how</span> <span class="ln" style="--lx:0.75px;--ws:-0.187px">to pair aged</span><br /> <span class="ln" style="--lx:-0.02px;--ws:-0.687px">alpine cheeses with</span> <span class="ln" style="--lx:1.40px;--ws:-0.188px">honey, nuts, and</span><br /> <span class="ln" style="--lx:-0.13px;--ws:-0.500px">fruits, plus</span> <span class="ln" style="--lx:0.75px;--ws:-0.063px">the golden rules to</span> <span class="ln" style="--lx:1.19px;--ws:-0.750px">keep your</span><br /> <span class="ln" style="--lx:-0.25px;--ws:-0.500px">cheese fresh.</span></p>
+              <a class="button button--sm" href="article-cheese.html">Read Article</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="lifestyle" aria-label="Farm-fresh dairy lifestyle">
+        <img
+          class="lifestyle__image"
+          src="assets/images/home-lifestyle.png"
+          alt="Milk bottle and cheese among wildflowers in a meadow"
+          width="1440"
+          height="663"
+        />
+      </section>
+
+      <section class="newsletter" id="newsletter">
+        <div class="newsletter__inner">
+          <div class="newsletter__info">
+            <h2 class="newsletter__title" data-fit="index-20"><span class="ln" style="--lx:-0.17px;--ws:0.075px">Join Our Alpine Family</span></h2>
+            <p class="newsletter__text" data-fit="index-21"><span class="ln" style="--lx:-0.03px;--ws:-0.212px">Get farm-fresh news, wholesome</span> <span class="ln" style="--lx:-0.99px;--ws:-0.500px">recipes, and</span><br /> <span class="ln" style="--lx:-0.31px;--ws:-0.437px">exclusive offers delivered</span> <span class="ln" style="--lx:1.25px;--ws:0.188px">straight to your inbox.</span></p>
+          </div>
+          <form class="newsletter__form" novalidate>
+            <label class="visually-hidden" for="newsletter-email">
+              Email address
+            </label>
+            <input
+              class="newsletter__input"
+              id="newsletter-email"
+              type="email"
+              name="email"
+              placeholder="Enter your email address"
+              autocomplete="email"
+              required
+            />
+            <p class="newsletter__error" hidden>Please enter a valid email</p>
+            <button class="button button--subscribe" type="submit">
+              Subscribe
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <a class="logo logo--footer" href="#home">
+            <img
+              class="logo__icon"
+              src="assets/icons/dairy-logo.png"
+              alt=""
+              width="32"
+              height="32"
+            />
+            <span class="logo__text">Milatte</span>
+          </a>
+          <p class="footer__text" data-fit="index-23"><span class="ln" style="--lx:-0.25px;--ws:-0.275px">Elevating your everyday style.</span><br /> <span class="ln" style="--lx:-0.63px;--ws:0.063px">Sustainably sourced, thoughtfully</span><br /> <span class="ln" style="--lx:-0.78px;--ws:0.300px">designed, and made to last.</span></p>
+        </div>
+
+        <div class="footer__media">
+          <img
+            class="footer__image"
+            src="assets/images/footer-landscape.jpg"
+            alt="Alpine mountain landscape"
+            width="735"
+            height="412"
+          />
+        </div>
+
+        <div class="footer__social">
+          <h2 class="footer__title" data-fit="index-24">Newsletter</h2>
+          <p class="footer__caption" data-fit="index-25"><span class="ln" style="--lx:0.04px;--ws:-0.438px">Subscribe for exclusive</span><br /> <span class="ln" style="--lx:0.56px;--ws:0.375px">off our</span> <span class="ln" style="--lx:-0.44px;--ws:0.000px">socials</span></p>
+          <ul class="social">
+            <li class="social__item">
+              <a
+                class="social__link"
+                href="https://t.me/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Telegram"
+              >
+                <img
+                  class="social__bg"
+                  src="assets/icons/social-bg.svg"
+                  alt=""
+                  width="40"
+                  height="40"
+                />
+                <img
+                  class="social__icon"
+                  src="assets/icons/telegram.png"
+                  alt=""
+                  width="25"
+                  height="25"
+                />
+              </a>
+            </li>
+            <li class="social__item">
+              <a
+                class="social__link"
+                href="https://facebook.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+              >
+                <img
+                  class="social__bg"
+                  src="assets/icons/social-bg.svg"
+                  alt=""
+                  width="40"
+                  height="40"
+                />
+                <img
+                  class="social__icon"
+                  src="assets/icons/facebook.png"
+                  alt=""
+                  width="25"
+                  height="25"
+                />
+              </a>
+            </li>
+            <li class="social__item">
+              <a
+                class="social__link"
+                href="https://instagram.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+              >
+                <img
+                  class="social__bg"
+                  src="assets/icons/social-bg.svg"
+                  alt=""
+                  width="40"
+                  height="40"
+                />
+                <img
+                  class="social__icon"
+                  src="assets/icons/instagram.png"
+                  alt=""
+                  width="25"
+                  height="25"
+                />
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <div class="overlay" hidden></div>
+
+    <script src="js/components/burger.js"></script>
+    <script src="js/components/form.js"></script>
+    <script src="js/components/scroll.js"></script>
+    <script src="js/components/reveal.js"></script>
+  </body>
+</html>
